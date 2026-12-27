@@ -1,5 +1,12 @@
 ## Hi there 👋
+My name is Ehinowen Uwa. This is a repository for my personal projects.
 
+Here is a breakdown of what you'll find here:
+*common-classes* - A repository of common functions for my Unity game engine projects, organized by namespace based on purpose.
+*test-game-lgdc* - A repository containing an unfinished video game started in Godot by my Game Development club at my college. As team lead, I spearheaded and encouraged the use of Github. The project will hopefully be continued in Spring 2027, when the club will be restructured.
+*WorkoutTracker* - A Python CLI connected to an AWS backend server with Supabase for data storage, the project is designed to facilitate the tracking and recording of workout and exercise data from day-to-day. I later reworked this app into a full-stack React application using the same database, with an improved front-end and this project integrated into the system for emergencies.
+*unmasked* - A work-in-progress RPG game I am developing with my best friend, an experienced pixel artist, with consulting from another developer.
+*stylebyjoyce3*
 <!--
 **Astokchokxrselak/Astokchokxrselak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
